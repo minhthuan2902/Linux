@@ -1,0 +1,10 @@
+[Thread A] Đang ghi dòng lệnh thứ 1
+[Thread B] Đang ghi dòng lệnh thứ 1
+[Thread B] Đang ghi dòng lệnh thứ 2
+[Thread B] Đang ghi dòng lệnh thứ 3
+[Thread B] Đang ghi dòng lệnh thứ 4
+[Thread B] Đang ghi dòng lệnh thứ 5
+[Thread A] Đang ghi dòng lệnh thứ 2
+[Thread A] Đang ghi dòng lệnh thứ 3
+[Thread A] Đang ghi dòng lệnh thứ 4
+[Thread A] Đang ghi dòng lệnh thứ 5

@@ -1,0 +1,8 @@
+[Thread 1] Ghi giá trị mới: 1
+[Thread 3] Ghi giá trị mới: 3
+[Thread 2] Ghi giá trị mới: 5
+[Thread 1] Ghi giá trị mới: 7
+[Thread 3] Ghi giá trị mới: 9
+[Thread 2] Ghi giá trị mới: 11
+[Thread 1] Ghi giá trị mới: 13
+[Thread 3] Ghi giá trị mới: 15

@@ -1,0 +1,7 @@
+//1
+more /var/log/syslog
+pidof more
+ls -l /proc/38000/fd
+//2
+ls / | sort
+cat /etc/passwd | more
